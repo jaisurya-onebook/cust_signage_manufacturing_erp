@@ -1,0 +1,59 @@
+{% extends "templates/web.html" %}
+
+{% block page_content %}
+<div class="container py-5">
+	<h2 class="mb-2">Onsite Signage Project Status</h2>
+	<p class="text-muted mb-4">Live stage-by-stage progress for your signage manufacturing and installation orders.</p>
+
+	{% if not projects %}
+		<div class="alert alert-info">No signage projects found for your account.</div>
+	{% endif %}
+
+	{% for p in projects %}
+	<div class="card mb-4 shadow-sm">
+		<div class="card-header d-flex justify-content-between align-items-center">
+			<div>
+				<strong>{{ p.project_name }}</strong>
+				{% if p.customer %}<span class="text-muted ml-2">({{ p.customer }})</span>{% endif %}
+			</div>
+			<div>
+				<span class="badge badge-{{ 'success' if p.status == 'Completed' else 'primary' }}">{{ p.status }}</span>
+				<span class="ml-2 font-weight-bold">{{ "%.0f"|format(p.percent_complete or 0) }}%</span>
+			</div>
+		</div>
+		<div class="card-body">
+			<div class="progress mb-3" style="height: 10px;">
+				<div class="progress-bar bg-success" role="progressbar" style="width: {{ p.percent_complete or 0 }}%;"></div>
+			</div>
+			{% if p.expected_end_date %}
+				<p class="small text-muted mb-3">Target Completion: {{ frappe.utils.formatdate(p.expected_end_date) }}</p>
+			{% endif %}
+			<div class="table-responsive">
+				<table class="table table-sm mb-0">
+					<thead>
+						<tr>
+							<th>Stage / Task</th>
+							<th>Status</th>
+							<th>Target Date</th>
+						</tr>
+					</thead>
+					<tbody>
+						{% for t in p.tasks %}
+						<tr>
+							<td>{{ t.subject }}</td>
+							<td>
+								<span class="badge badge-{{ 'success' if t.status == 'Completed' else ('warning' if t.status == 'Working' else 'secondary') }}">
+									{{ t.status }}
+								</span>
+							</td>
+							<td>{{ frappe.utils.formatdate(t.exp_end_date) if t.exp_end_date else '-' }}</td>
+						</tr>
+						{% endfor %}
+					</tbody>
+				</table>
+			</div>
+		</div>
+	</div>
+	{% endfor %}
+</div>
+{% endblock %}

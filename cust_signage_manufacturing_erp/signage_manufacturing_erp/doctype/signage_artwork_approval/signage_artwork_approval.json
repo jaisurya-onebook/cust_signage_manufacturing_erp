@@ -1,0 +1,162 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2026-12-04 05:50:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "customer",
+  "signage_site_survey",
+  "status",
+  "revision_no",
+  "column_break_main",
+  "quotation",
+  "sales_order",
+  "project",
+  "assigned_designer",
+  "section_break_artwork",
+  "artwork_file",
+  "client_approved_on",
+  "client_remarks"
+ ],
+ "fields": [
+  {
+   "default": "SAA-.YYYY.-.#####",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "SAA-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Customer",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "fieldname": "signage_site_survey",
+   "fieldtype": "Link",
+   "label": "Signage Site Survey",
+   "options": "Signage Site Survey"
+  },
+  {
+   "default": "Pending Design",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Pending Design\nSent to Client\nRevision Requested\nApproved\nRejected"
+  },
+  {
+   "default": "1",
+   "fieldname": "revision_no",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Revision No"
+  },
+  {
+   "fieldname": "column_break_main",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "quotation",
+   "fieldtype": "Link",
+   "label": "Quotation",
+   "options": "Quotation"
+  },
+  {
+   "fieldname": "sales_order",
+   "fieldtype": "Link",
+   "label": "Sales Order",
+   "options": "Sales Order"
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Project",
+   "options": "Project"
+  },
+  {
+   "fieldname": "assigned_designer",
+   "fieldtype": "Link",
+   "label": "Assigned Designer",
+   "options": "User"
+  },
+  {
+   "fieldname": "section_break_artwork",
+   "fieldtype": "Section Break",
+   "label": "Artwork & Sign-Off"
+  },
+  {
+   "fieldname": "artwork_file",
+   "fieldtype": "Attach",
+   "label": "Artwork / Mockup File"
+  },
+  {
+   "fieldname": "client_approved_on",
+   "fieldtype": "Datetime",
+   "label": "Client Approved On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "client_remarks",
+   "fieldtype": "Small Text",
+   "label": "Client Remarks"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-04 05:50:00.000000",
+ "modified_by": "Administrator",
+ "module": "Signage Manufacturing ERP",
+ "name": "Signage Artwork Approval",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales User",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Projects User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

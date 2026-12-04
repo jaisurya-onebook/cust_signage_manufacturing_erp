@@ -1,0 +1,31 @@
+{
+ "content": null,
+ "creation": "2026-12-04 07:08:00.000000",
+ "docstatus": 0,
+ "doctype": "Page",
+ "icon": "kanban",
+ "idx": 0,
+ "modified": "2026-12-04 07:08:00.000000",
+ "modified_by": "Administrator",
+ "module": "Signage Manufacturing ERP",
+ "name": "project-task-board",
+ "owner": "Administrator",
+ "page_name": "project-task-board",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Projects User"
+  },
+  {
+   "role": "Projects Manager"
+  },
+  {
+   "role": "Sales User"
+  }
+ ],
+ "standard": "Yes",
+ "system_page": 0,
+ "title": "Project Task Board"
+}

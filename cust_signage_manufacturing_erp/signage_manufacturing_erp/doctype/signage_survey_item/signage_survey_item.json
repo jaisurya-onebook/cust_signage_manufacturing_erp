@@ -1,0 +1,123 @@
+{
+ "actions": [],
+ "creation": "2026-12-04 05:50:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "signage_type",
+  "description",
+  "illumination",
+  "mounting_surface",
+  "column_break_dims",
+  "width",
+  "height",
+  "unit",
+  "qty",
+  "sq_ft",
+  "total_sq_ft",
+  "power_available",
+  "site_photo"
+ ],
+ "fields": [
+  {
+   "fieldname": "signage_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Signage Type",
+   "options": "LED Channel Letter\n3D Acrylic Letter\nACP Fascia Board\nFlex / Vinyl Print\nNeon / LED Neon\nPylon / Totem\nWayfinding / Directional\nOther",
+   "reqd": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Description / Location"
+  },
+  {
+   "fieldname": "illumination",
+   "fieldtype": "Select",
+   "label": "Illumination",
+   "options": "Frontlit LED\nBacklit Halo LED\nNon-Lit\nEdge-Lit\nDigital Screen"
+  },
+  {
+   "fieldname": "mounting_surface",
+   "fieldtype": "Select",
+   "label": "Mounting Surface",
+   "options": "ACP Cladding\nConcrete / Brick Wall\nGlass\nMetal Frame\nPole / Ground\nOther"
+  },
+  {
+   "fieldname": "column_break_dims",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "width",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Width",
+   "reqd": 1
+  },
+  {
+   "fieldname": "height",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Height",
+   "reqd": 1
+  },
+  {
+   "default": "ft",
+   "fieldname": "unit",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Unit",
+   "options": "ft\nin\ncm\nmm",
+   "reqd": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "qty",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Qty",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sq_ft",
+   "fieldtype": "Float",
+   "label": "Sq. Ft. (Per Unit)",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_sq_ft",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Total Sq. Ft.",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "power_available",
+   "fieldtype": "Check",
+   "label": "Power Point Available"
+  },
+  {
+   "fieldname": "site_photo",
+   "fieldtype": "Attach Image",
+   "label": "Site Photo"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-04 05:50:00.000000",
+ "modified_by": "Administrator",
+ "module": "Signage Manufacturing ERP",
+ "name": "Signage Survey Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
